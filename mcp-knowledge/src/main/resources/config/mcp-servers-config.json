@@ -1,0 +1,21 @@
+{
+  "mcpServers": {
+    "filesystem": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@modelcontextprotocol/server-filesystem",
+        "/Users/yangyinkai/Desktop",
+        "/Users/yangyinkai/Desktop"
+      ]
+    },
+    "mcp-server-computer": {
+      "command": "java",
+      "args": [
+        "-Dspring.ai.mcp.server.stdio=true",
+        "-jar",
+        "/Users/yangyinkai/.m2/repository/com/yinkai/mcp-knowledge/1.0-SNAPSHOT/mcp-knowledge-1.0-SNAPSHOT.jar"
+      ]
+    }
+  }
+}

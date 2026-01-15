@@ -1,0 +1,12 @@
+spring:
+  application:
+    name: mcp-server-computer
+  main:
+    web-application-type: none
+  ai:
+    mcp:
+      server:
+        stdio: true
+        server-info:
+          name: mcp-server-computer
+          version: 1.0.0
